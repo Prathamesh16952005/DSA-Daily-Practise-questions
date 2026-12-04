@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0876-middle-of-the-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
