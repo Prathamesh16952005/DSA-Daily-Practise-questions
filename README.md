@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1406-stone-game-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1202-smallest-string-with-swaps](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Doubly-Linked List
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2076-process-restricted-friend-requests](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3310-remove-methods-from-project) |
 ## Topological Sort
 |  |
@@ -467,4 +470,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
