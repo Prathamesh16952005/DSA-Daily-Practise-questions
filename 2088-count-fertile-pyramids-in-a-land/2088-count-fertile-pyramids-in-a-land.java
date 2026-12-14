@@ -1,62 +1,28 @@
-
 class Solution {
-
     public int countPyramids(int[][] grid) {
-
-        int m = grid.length;
-        int n = grid[0].length;
-
-        long ans = 0;
-
-        // Count normal pyramids
-        ans += count(grid, m, n, true);
-
-        // Count inverse pyramids
-        ans += count(grid, m, n, false);
-
-        return (int) ans;
+        return count(grid, 0, 1) + count(grid, grid.length - 1, -1);
     }
 
-    private long count(int[][] grid, int m, int n,
-                       boolean normal) {
-
-        int[] prev = new int[n];
-        int[] curr = new int[n];
-
-        long total = 0;
-
-        for (int step = 0; step < m; step++) {
-
-            int i = normal ? m - 1 - step : step;
-
-            for (int j = 0; j < n; j++) {
-
-                curr[j] = 0;
-
-                if (grid[i][j] == 0) {
+    private int count(int[][] grid, int start, int step) {
+        int cols = grid[0].length;
+        int[] previous = new int[cols + 2];
+        int[] current = new int[cols + 2];
+        int total = 0;
+        for (int row = start; row >= 0 && row < grid.length; row += step) {
+            for (int col = 1; col <= cols; col++) {
+                if (grid[row][col - 1] == 0) {
+                    current[col] = 0;
                     continue;
                 }
 
-                int height = 1;
-
-                if (j > 0 && j < n - 1 && step > 0) {
-
-                    height = 1 + Math.min(
-                        prev[j - 1],
-                        Math.min(prev[j], prev[j + 1])
-                    );
-                }
-
-                curr[j] = height;
-
-                total += height - 1;
+                int height = Math.min(previous[col], Math.min(previous[col - 1], previous[col + 1]));
+                current[col] = height + 1;
+                total += height;
             }
-
-            int[] temp = prev;
-            prev = curr;
-            curr = temp;
+            int[] swap = previous;
+            previous = current;
+            current = swap;
         }
-
         return total;
     }
 }
