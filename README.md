@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1406-stone-game-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2301-match-substring-after-replacement](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2747-count-zero-request-servers) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1406-stone-game-iii) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0733-flood-fill) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bracket Sequences
 |  |
