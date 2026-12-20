@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0678-valid-parenthesis-string) |
 | [0901-online-stock-span](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0901-online-stock-span) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2301-match-substring-after-replacement](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0901-online-stock-span](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0901-online-stock-span) |
+| [2104-sum-of-subarray-ranges](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Queue
 |  |
 | ------- |
