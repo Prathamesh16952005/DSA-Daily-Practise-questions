@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1201-ugly-number-iii) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -505,4 +506,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prathamesh16952005/DSA-Daily-Practise-questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
